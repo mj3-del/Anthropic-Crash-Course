@@ -1,0 +1,13 @@
+.env
+.DS_Store
+
+# Nested workshop repo (has its own git history; we don't track it from here)
+Basecamp-Exercises/
+
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.vscode/
+*.ipynb_checkpoints
+.pytest_cache/
